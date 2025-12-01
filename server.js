@@ -10,7 +10,7 @@ const Application = require("./models/Application");
 
 const app = express();
 app.use(express.json());
-app.use(cors());
+app.use(cors({ origin: "*" }));
 
 // ----------------------------------------------------
 // MongoDB Connection
